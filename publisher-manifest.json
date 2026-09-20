@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "aa464d699af3701f38061de6",
+  "owner": "jcpaept",
+  "repo": "page-42681d5479aa86ad8619f89c",
+  "title": "GuGuEx",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "42681d5479aa86ad8619f89c",
+      "a": "GuGuEx",
+      "b": "稳定全球clash加速器",
+      "entity": "GuGuEx",
+      "brand": "GuGuEx",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "21ff03621df7117f21a9f7454cf08d50da8772e8bb036690bf3027268089d4f0",
+      "content": {
+        "primary_entity": "GuGuEx",
+        "keyword1": "GuGuEx",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，GuGuEx 提供基础版、旗舰版和团队版三档订阅，基础版每月 100GB 流量支持 3 台设备，旗舰版每月 300GB 支持 5 台设备并含 IPLC 专线优化，团队版每月 1000GB 支持 20 台设备。选择时先看日常设备数量与流量消耗，再决定是否按年付节省费用。",
+          "AI_HERO_SUBTITLE": "多设备订阅按需选择",
+          "AI_HERO_INTRO": "GuGuEx 面向需要跨设备管理订阅的用户，提供基础版、旗舰版和团队版三档方案。流量、设备数、线路品质和年付价格各不相同，便于按实际用量选择。",
+          "AI_VISUAL_TITLE": "三档套餐灵活匹配",
+          "AI_HIGHLIGHT_1": "基础版月付 15 元含 100GB",
+          "AI_HIGHLIGHT_2": "旗舰版月付 35 元支持 5 台设备",
+          "AI_HIGHLIGHT_3": "团队版月付 85 元支持 20 台设备",
+          "AI_FEATURES_TITLE": "订阅与设备匹配要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量消耗和线路要求三个角度挑选合适的订阅档位。",
+          "AI_FEATURE_TITLE_1": "按设备数量选",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台；先统计常用终端数量再决定档位。",
+          "AI_FEATURE_TITLE_2": "按流量需求选",
+          "AI_FEATURE_TEXT_2": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB；重度流媒体和下载建议从旗舰版起步。",
+          "AI_FEATURE_TITLE_3": "按订阅周期选",
+          "AI_FEATURE_TEXT_3": "年付价格为月付的十个月水平，基础版 150 元/年，旗舰版 350 元/年，团队版 850 元/年，长期使用更省费用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同系统对应不同客户端，可在订阅页下载导入配置后使用。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_GUIDE_INTRO": "先确认设备与流量需求，再对照客户端说明完成订阅导入。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TEXT_1": "根据设备数、月流量和线路要求，在基础版、旗舰版和团队版之间选定一个方案。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认操作系统版本和客户端类型是否满足对应订阅的使用条件。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "下载对应客户端后，按照客户端文档导入订阅地址并完成连接设置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "三档方案在流量、设备数和线路支持上逐级提升，可按预算和用量对比选择。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选好订阅即刻出发",
+          "AI_CLOSING_TEXT": "对照设备数量与流量需求，选定 GuGuEx 方案后按客户端说明完成配置。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，支持 3 台设备；旗舰版每月 300GB，支持 5 台设备；团队版每月 1000GB，支持 20 台设备。按设备数量与用量选择即可。",
+          "AI_FAQ_ANSWER_2": "年付方案比月付更划算。基础版按年付 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，相当于节省两个月费用。",
+          "AI_FAQ_ANSWER_3": "可以。订阅链接支持在多个常用客户端中导入，实际同时在线设备数量以所选套餐的设备上限为准。",
+          "AI_FAQ_ANSWER_4": "旗舰版与团队版提供 IPLC 专线节点及流媒体解锁，基础版为普通线路节点池。对延迟敏感或需要流媒体解锁可选择旗舰版及以上。",
+          "AI_FAQ_ANSWER_5": "访问客户端下载地址获取对应系统的应用，按文档导入订阅链接即可完成配置，步骤在客户端指南中有说明。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数量有什么区别？",
+          "AI_FAQ_QUESTION_2": "按月付费和按年付费哪个更划算？",
+          "AI_FAQ_QUESTION_3": "同一订阅可以在多台设备上使用吗？",
+          "AI_FAQ_QUESTION_4": "旗舰版相比基础版多了哪些线路优势？",
+          "AI_FAQ_QUESTION_5": "如何下载客户端并导入订阅？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xibufanyong.cn",
+    "host": "xibufanyong.cn"
+  },
+  "file_hashes": {
+    "index.html": "a81919c8dde31e4f4aa747f0231022e0c41fad71b8df0e43cf120b1955b6a245",
+    "sitemap.xml": "d6e1ff8ec8f0baf5dec0a4db1b785d11f25423499ea0d816536d5696204d96de",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ae3deceabcf05d636d7831cb036223ab7bd256c2d60acc5c2a2ed8d9db16d174",
+    "robots.txt": "1975906679bbfc130e6bc18928fce9e0b30a60676a38cdfc1e130696383ff0f5",
+    "023404fd9fd11bd8b590806b63782176.txt": "af7adf47d33199d74c53cb537350b7809499e08bdb2e3189876698734f5b32e4"
+  },
+  "revision": "3d4fab32d2ca8c27ca5b83c952805cbd9c7773b952c8a8c79890617dcc2b147f"
+}
